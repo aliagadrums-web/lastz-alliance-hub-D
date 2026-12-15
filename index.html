@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b2b"><title>Last Z Alliance Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">LZ</div><div><b>LAST Z <span>ALLIANCE HUB</span></b><small>COMMAND CENTER · OBLV · #776</small></div></div>
+  <div class="top-actions"><span class="season">TEMPORADA: TRANSICIÓN</span><button id="adminToggle" class="outline">Modo administración</button></div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <div class="side-label">CENTRO DE MANDO</div>
+  <nav id="nav">
+    <button class="nav active" data-page="overview">◫ <span>Overview</span></button>
+    <button class="nav" data-page="duel">⚔ <span>Alliance Duel</span></button>
+    <button class="nav" data-page="events">▦ <span>Eventos</span></button>
+    <button class="nav" data-page="members">♙ <span>Miembros</span></button>
+    <button class="nav" data-page="intelligence">⌁ <span>Intelligence</span></button>
+    <button class="nav" data-page="rankings">♜ <span>Rankings</span></button>
+    <button class="nav" data-page="seasons">◷ <span>Temporadas</span></button>
+    <button class="nav admin-only hidden" data-page="admin">⚙ <span>Administración</span></button>
+  </nav>
+  <div class="side-foot"><span class="dot"></span> DATOS LOCALES / DEMO</div>
+</aside>
+<main>
+<section class="hero">
+  <div><p class="eyebrow">ALLIANCE COMMAND CENTER</p><h1 id="pageTitle">Overview</h1><p id="pageDesc">Una visión clara del estado y la actividad de la alianza.</p></div>
+  <div class="hero-mark">OBLV<span>776</span></div>
+</section>
+<div id="content"></div>
+<footer>LAST Z ALLIANCE HUB <span>· Prototipo inicial · Datos de ejemplo, no oficiales</span></footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body></html>
